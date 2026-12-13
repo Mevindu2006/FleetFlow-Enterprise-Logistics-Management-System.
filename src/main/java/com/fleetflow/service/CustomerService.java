@@ -23,6 +23,13 @@ public class CustomerService {
         return customers;
     }
 
-
+    public Customer getCustomerById(Long id){
+        for(Customer customer : customers){
+            if(customer.getCustomerId().equals(id)){
+                return customer;
+            }
+        }
+        return null;
+    }
 
 }
