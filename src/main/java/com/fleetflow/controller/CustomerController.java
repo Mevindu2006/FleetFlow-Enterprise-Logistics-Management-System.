@@ -24,6 +24,10 @@ public class CustomerController {
         return customerService.allRegisteredCustomers();
     }
 
+    @GetMapping("/{id}")
+    public Customer getCustomerById(@PathVariable Long id){
+        return customerService.getCustomerById(id);
+    }
 
 
 }
