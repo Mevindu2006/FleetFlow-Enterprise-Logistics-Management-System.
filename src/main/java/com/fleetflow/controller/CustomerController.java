@@ -19,6 +19,11 @@ public class CustomerController {
         return customerService.registerCustomer(customer);
     }
 
+    @GetMapping
+    public List<Customer> allRegisteredCustomers(){
+        return customerService.allRegisteredCustomers();
+    }
+
 
 
 }
