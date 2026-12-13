@@ -14,6 +14,11 @@ public class CustomerController {
 
     private final CustomerService customerService;
 
+    @PostMapping()
+    public Customer registerCustomer(@RequestBody Customer customer){
+        return customerService.registerCustomer(customer);
+    }
+
 
 
 }
