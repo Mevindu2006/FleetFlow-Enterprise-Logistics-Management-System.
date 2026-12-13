@@ -19,6 +19,10 @@ public class CustomerService {
         return customer;
     }
 
+    public List<Customer> allRegisteredCustomers(){
+        return customers;
+    }
+
 
 
 }
