@@ -1,0 +1,19 @@
+package com.fleetflow.controller;
+
+import com.fleetflow.model.Customer;
+import com.fleetflow.service.CustomerService;
+import lombok.AllArgsConstructor;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@AllArgsConstructor
+@RequestMapping("/api/customers")
+public class CustomerController {
+
+    private final CustomerService customerService;
+
+
+
+}
