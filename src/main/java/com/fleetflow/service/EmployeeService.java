@@ -17,5 +17,17 @@ public class EmployeeService {
         return employees;
     }
 
+    public List<Employee> viewAllEmployees(){
+        return employees;
+    }
+
+    public Employee EmployeeGetById(Long id){
+        for(Employee employee : employees){
+            if(employee.getEmployeeId().equals(id)){
+                return employee;
+            }
+        }
+        return null;
+    }
 
 }
