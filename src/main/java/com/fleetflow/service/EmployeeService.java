@@ -43,6 +43,8 @@ public class EmployeeService {
         return null;
     }
 
-
+    public boolean deleteEmployee(Long id){
+        return employees.removeIf(employee -> employee.getEmployeeId().equals(id));
+    }
 
 }
