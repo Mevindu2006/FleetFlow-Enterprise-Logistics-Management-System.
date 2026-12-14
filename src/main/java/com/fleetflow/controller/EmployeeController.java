@@ -24,6 +24,11 @@ public class EmployeeController {
         return employeeService.viewAllEmployees();
     }
 
+    @GetMapping("/{id}")
+    public Employee EmployeeGetById(@PathVariable Long id){
+        return employeeService.EmployeeGetById(id);
+    }
+
 
 
 }
