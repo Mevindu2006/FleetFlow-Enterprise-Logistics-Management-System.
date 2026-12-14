@@ -29,6 +29,9 @@ public class EmployeeController {
         return employeeService.EmployeeGetById(id);
     }
 
-
+    @PutMapping("/{id}")
+    public Employee updateEmployee(@PathVariable Long id, @RequestBody Employee employee){
+        return employeeService.updateEmployee(id, employee);
+    }
 
 }
