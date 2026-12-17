@@ -43,7 +43,9 @@ public class DriverRepository {
         return null;
     }
 
-
+    public boolean deleteDriver(Long id){
+        return drivers.removeIf(driver -> driver.getDriverId().equals(id));
+    }
 
 
 }
