@@ -1,0 +1,23 @@
+package com.fleetflow.repository;
+
+import com.fleetflow.model.Driver;
+import org.springframework.stereotype.Repository;
+
+import java.util.ArrayList;
+import java.util.List;
+
+@Repository
+public class DriverRepository {
+
+    private Long countId = 1l;
+
+    private final List<Driver> drivers = new ArrayList<>();
+
+    public Driver saveDriver(Driver driver){
+        driver.setDriverId(countId++);
+        drivers.add(driver);
+        return driver;
+    }
+
+
+}
