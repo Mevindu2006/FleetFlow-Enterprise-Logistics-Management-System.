@@ -35,7 +35,7 @@ public class DriverController {
     }
 
     @DeleteMapping("/{id}")
-    public boolean deleteDriver(Long id){
+    public boolean deleteDriver(@PathVariable Long id){
         return driverService.deleteDriver(id);
     }
 
