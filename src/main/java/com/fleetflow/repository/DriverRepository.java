@@ -19,5 +19,19 @@ public class DriverRepository {
         return driver;
     }
 
+    public List<Driver> retrieveAllDrivers(){
+        return drivers;
+    }
+
+    public Driver getDriverById(Long id){
+        for(Driver driver : drivers){
+            if(driver.getDriverId().equals(id)){
+                return driver;
+            }
+        }
+        return null;
+    }
+
+
 
 }
