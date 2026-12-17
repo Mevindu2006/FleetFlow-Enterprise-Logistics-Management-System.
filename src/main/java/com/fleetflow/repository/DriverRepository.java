@@ -32,6 +32,18 @@ public class DriverRepository {
         return null;
     }
 
+    public Driver updateDriver(Long id, Driver driver){
+        for(int i = 0; drivers.size() > i; i++){
+            if(drivers.get(i).getDriverId().equals(id)){
+                driver.setDriverId(id);
+                drivers.set(i, driver);
+                return driver;
+            }
+        }
+        return null;
+    }
+
+
 
 
 }
