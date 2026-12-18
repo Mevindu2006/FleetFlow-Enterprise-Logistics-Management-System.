@@ -23,5 +23,13 @@ public class VehicleRepository {
         return vehicles;
     }
 
+    public Vehicle getVehicleById(Long id){
+        for(Vehicle vehicle : vehicles){
+            if(vehicle.getVehicleId().equals(id)){
+                return vehicle;
+            }
+        }
+        return null;
+    }
 
 }
