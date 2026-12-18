@@ -19,4 +19,9 @@ public class VehicleRepository {
         return vehicle;
     }
 
+    public List<Vehicle> retrieveAllVehicle(){
+        return vehicles;
+    }
+
+
 }
