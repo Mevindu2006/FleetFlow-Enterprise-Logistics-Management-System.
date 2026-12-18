@@ -13,6 +13,10 @@ public class VehicleRepository {
 
     private final List<Vehicle> vehicles = new ArrayList<>();
 
-
+    public Vehicle saveVehicle(Vehicle vehicle){
+        vehicle.setVehicleId(countId++);
+        vehicles.add(vehicle);
+        return vehicle;
+    }
 
 }
