@@ -32,4 +32,16 @@ public class VehicleRepository {
         return null;
     }
 
+    public Vehicle updateVehicle(Long id, Vehicle vehicle){
+        for(int i = 0; vehicles.size() > i; i++){
+            if(vehicles.get(i).getVehicleId().equals(id)){
+                vehicle.setVehicleId(id);
+                vehicles.set(i, vehicle);
+                return vehicle;
+            }
+        }
+        return null;
+    }
+
+
 }
