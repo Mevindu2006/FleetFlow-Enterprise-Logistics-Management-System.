@@ -44,4 +44,14 @@ public class VehicleRepository {
     }
 
 
+    public boolean deleteVehicle(Long id){
+        for(Vehicle vehicle : vehicles){
+            if(vehicle.getVehicleId().equals(id)){
+                vehicles.remove(vehicle);
+                return true;
+            }
+        }
+        return false;
+    }
+
 }
