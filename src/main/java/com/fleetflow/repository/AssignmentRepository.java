@@ -43,6 +43,14 @@ public class AssignmentRepository {
         return null;
     }
 
-
+    public boolean deleteAssignment(Long id){
+        for(Assignment assignment : assignments){
+            if(assignment.getAssignmentId().equals(id)){
+                assignments.remove(assignment);
+                return true;
+            }
+        }
+        return false;
+    }
 
 }
