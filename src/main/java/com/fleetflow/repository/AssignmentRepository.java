@@ -9,7 +9,7 @@ import java.util.List;
 @Repository
 public class AssignmentRepository {
 
-    private final Long countId = 1l;
+    private Long countId = 1l;
 
     private final List<Assignment> assignments = new ArrayList<>();
 
