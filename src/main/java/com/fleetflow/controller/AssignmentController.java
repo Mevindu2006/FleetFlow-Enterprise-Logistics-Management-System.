@@ -15,7 +15,7 @@ public class AssignmentController {
     private final AssignmentService assignmentService;
 
     @PostMapping()
-    public Assignment saveAssignment(Assignment assignment){
+    public Assignment saveAssignment(@RequestBody Assignment assignment){
         return assignmentService.saveAssignment(assignment);
     }
 
@@ -25,17 +25,17 @@ public class AssignmentController {
     }
 
     @GetMapping("/{id}")
-    public Assignment getAssignment(Long id){
+    public Assignment getAssignment(@PathVariable Long id){
         return assignmentService.getAssignment(id);
     }
 
     @PutMapping("/{id}")
-    public Assignment updateAssignment(Long id, Assignment assignment){
+    public Assignment updateAssignment(@PathVariable Long id, @RequestBody Assignment assignment){
         return assignmentService.updateAssignment(id, assignment);
     }
 
     @DeleteMapping("/{id}")
-    public boolean deleteAssignment(Long id){
+    public boolean deleteAssignment(@PathVariable Long id){
         return assignmentService.deleteAssignment(id);
     }
 
