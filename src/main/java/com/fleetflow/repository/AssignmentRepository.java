@@ -23,4 +23,13 @@ public class AssignmentRepository {
         return assignments;
     }
 
+    public Assignment getAssignment(Long id){
+        for(Assignment assignment : assignments){
+            if(assignment.getAssignmentId().equals(id)){
+                return assignment;
+            }
+        }
+        return null;
+    }
+
 }
