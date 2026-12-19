@@ -19,5 +19,8 @@ public class AssignmentRepository {
         return assignment;
     }
 
+    public List<Assignment> retrieveAllAssignments(){
+        return assignments;
+    }
 
 }
