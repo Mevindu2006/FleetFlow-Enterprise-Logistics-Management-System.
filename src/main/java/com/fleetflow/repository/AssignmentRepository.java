@@ -32,4 +32,17 @@ public class AssignmentRepository {
         return null;
     }
 
+    public Assignment updateAssignment(Long id, Assignment assignment){
+        for(int i = 0; assignments.size() > i; i++){
+            if(assignments.get(i).getAssignmentId().equals(id)){
+                assignment.setAssignmentId(id);
+                assignments.set(i, assignment);
+                return assignment;
+            }
+        }
+        return null;
+    }
+
+
+
 }
