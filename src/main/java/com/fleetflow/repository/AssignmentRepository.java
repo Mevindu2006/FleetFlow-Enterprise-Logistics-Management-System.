@@ -13,5 +13,11 @@ public class AssignmentRepository {
 
     private final List<Assignment> assignments = new ArrayList<>();
 
+    public Assignment saveAssignment(Assignment assignment){
+        assignment.setAssignmentId(countId);
+        assignments.add(assignment);
+        return assignment;
+    }
+
 
 }
