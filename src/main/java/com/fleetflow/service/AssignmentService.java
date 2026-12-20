@@ -37,6 +37,12 @@ public class AssignmentService {
     }
 
     public Assignment updateAssignment(Long id, Assignment assignment){
+        Driver driver = driverService.getDriverById(assignment.getDriverId());
+        Vehicle vehicle = vehicleService.getVehicleById(assignment.getVehicleId());
+
+        if (driver == null || vehicle == null) {
+            return null;
+        }
         return assignmentRepository.updateAssignment(id, assignment);
     }
 
