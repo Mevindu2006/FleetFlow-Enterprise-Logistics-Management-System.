@@ -9,9 +9,17 @@ import java.util.List;
 @Service
 public class EmployeeService {
 
-    private Long countId = 1l;
+    private Long countId = 6l;
 
     private final List<Employee> employees = new ArrayList<>();
+
+    public EmployeeService() {
+        employees.add(new Employee(1L, "Amal", "Fernando", "amal@gmail.com", "0771111111", "Operations", "Operations Manager", 150000.00));
+        employees.add(new Employee(2L, "Nimal", "Perera", "nimal@gmail.com", "0772222222", "Logistics", "Logistics Coordinator", 95000.00));
+        employees.add(new Employee(3L, "Kamal", "Silva", "kamal@gmail.com", "0773333333", "Human Resources", "HR Officer", 85000.00));
+        employees.add(new Employee(4L, "Saman", "Fernando", "saman@gmail.com", "0774444444", "Finance", "Accountant", 110000.00));
+        employees.add(new Employee(5L, "Ruwan", "Perera", "ruwan@gmail.com", "0775555555", "IT", "Software Engineer", 175000.00));
+    }
 
     public List<Employee> registerEmployee(Employee employee){
         employee.setEmployeeId(countId++);
