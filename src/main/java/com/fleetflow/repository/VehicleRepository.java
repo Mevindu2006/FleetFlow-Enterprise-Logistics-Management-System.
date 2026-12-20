@@ -9,9 +9,17 @@ import java.util.List;
 @Repository
 public class VehicleRepository {
 
-    private Long countId = 1l;
+    private Long countId = 6l;
 
     private final List<Vehicle> vehicles = new ArrayList<>();
+
+    public VehicleRepository() {
+        vehicles.add(new Vehicle(1L, "CAB-1234", "Toyota", "Hilux", 2023, "Pickup", "Diesel", 1000.0, "AVAILABLE"));
+        vehicles.add(new Vehicle(2L, "WP-5678", "Isuzu", "Elf", 2022, "Truck", "Diesel", 3500.0, "AVAILABLE"));
+        vehicles.add(new Vehicle(3L, "CP-9012", "Mitsubishi", "Canter", 2021, "Truck", "Diesel", 4000.0, "AVAILABLE"));
+        vehicles.add(new Vehicle(4L, "SP-3456", "Tata", "Ace", 2024, "Mini Truck", "Diesel", 750.0, "AVAILABLE"));
+        vehicles.add(new Vehicle(5L, "NW-7890", "Nissan", "Navara", 2023, "Pickup", "Diesel", 1200.0, "AVAILABLE"));
+    }
 
     public Vehicle saveVehicle(Vehicle vehicle){
         vehicle.setVehicleId(countId++);
